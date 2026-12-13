@@ -4,13 +4,13 @@
     <title>ATEM Proxy</title>
     <link>https://github.com/steijehillewaert/atem-proxy</link>
     <item>
-      <title>Version 2.1.6</title>
-      <pubDate>Sun, 18 Oct 2026 20:13:15 +0000</pubDate>
-      <sparkle:version>2.1.6</sparkle:version>
-      <sparkle:shortVersionString>2.1.6</sparkle:shortVersionString>
+      <title>Version 2.1.7</title>
+      <pubDate>Sun, 13 Dec 2026 18:13:59 +0000</pubDate>
+      <sparkle:version>2.1.7</sparkle:version>
+      <sparkle:shortVersionString>2.1.7</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[Lower idle CPU with full logs: status updates no longer re-render the log list (12% -&gt; 7% with two ATEMs and five clients).<br>]]></description>
-      <enclosure url="https://github.com/steijehillewaert/atem-proxy/releases/download/v2.1.6/ATEM-Proxy-2.1.6.zip" type="application/octet-stream" sparkle:edSignature="MnpMrBtx5lvH/iCgm6+okd+kFoDraLdmxy2wHFhiZLv4Cjgwqw4dc+Pv9RcxV9IA5KQd7pu1o+RuWz/XKfSIAw==" length="2119620" />
+      <description><![CDATA[Security update: the built-in updater (Sparkle) moves to 2.11.0-beta.2, which fixes GHSA-rw5q-p75w-q253. No other changes.<br>]]></description>
+      <enclosure url="https://github.com/steijehillewaert/atem-proxy/releases/download/v2.1.7/ATEM-Proxy-2.1.7.zip" type="application/octet-stream" sparkle:edSignature="nk0nEO7okRD7KYMC6rcSGUBf+gWk78khTjaAaZe7SbjzDw6c19BCbZe8G0Nc4P0Akr3m+e41AIv4jkm488UCDQ==" length="2128960" />
     </item>
   </channel>
 </rss>
